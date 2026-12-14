@@ -10,9 +10,8 @@ BOT_TOKEN = os.environ.get("BOT_TOKEN")
 GUILD_ID = os.environ.get("GUILD_ID")
 REDIRECT_URI = os.environ.get("REDIRECT_URI")
 
-DISCORD_API = "https://discord.com"
-DISCORD_OAUTH = "https://discord.com"
-
+DISCORD_API = "https://discord.com/api/v10"
+DISCORD_OAUTH = "https://discord.com/oauth2/authorize"
 @app.route("/")
 def home():
     oauth_url = (
